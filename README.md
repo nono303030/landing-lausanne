@@ -1,7 +1,7 @@
-# Landing Page - Candidature Propulse Lab
+# Landing Page - Candidature Ville de Lausanne - Programme 5D
 
 ## 🎯 Objectif
-Landing page de candidature personnalisée pour Propulse Lab présentant un profil hybride data/marketing/automation.
+Landing page de candidature personnalisée pour la Ville de Lausanne - Programme 5D (atelier marketing & administration), présentant un profil expert en Marketing, Data & Automation pour l'accompagnement à l'insertion professionnelle.
 
 ## 🚀 Installation
 
@@ -27,22 +27,22 @@ landingcandidature/
 
 ### Couleurs (dans styles.css)
 - Fond principal : `#FAFAFA`
-- Couleur d'accent (rouge) : `#fc0000`
-- Violet foncé : `#460056`
-- Bleu foncé : `#1d2671`
-- Noir : `#000000`
+- Couleur d'accent (rouge Suisse/Lausanne) : `#DC291E`
+- Rouge hover : `#B71C1C`
+- Rouge clair : `#FFEBEE`
+- Texte principal : `#1A1A1A`
 
 ### Contenu
-- **Section Hero** : Modifier le titre principal et la description
-- **Métriques LUMA** : Ajuster les chiffres selon vos résultats réels
-- **Stack technique** : Mettre à jour avec vos outils
+- **Section Hero** : Expert Marketing, Data & Automation pour accompagnement insertion Programme 5D
+- **Métriques** : -65% temps admin = plus coaching, +47% détection précoce difficultés
+- **Missions** : Accompagnement formateur, Formation intégrée, Organisation atelier, Qualité prestations
 
 ## 📊 Interactions
 
 Le script gère :
-- Quiz interactif sur l'IA et l'automatisation
+- Quiz interactif sur l'accompagnement insertion (programme 5D)
 - Animations au scroll
-- Comparaisons avec/sans profil
+- Comparaisons avec/sans profil marketing, data & automation
 
 ## 🔧 Technologies utilisées
 
@@ -73,4 +73,4 @@ Options recommandées :
 
 ---
 
-*Landing page créée pour Propulse Lab*
+*Landing page créée pour Arnaud Lavesque - Candidature Programme 5D - Ville de Lausanne*

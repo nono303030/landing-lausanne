@@ -237,52 +237,52 @@ window.addEventListener('load', () => {
     });
 });
 
-// Quiz IA & Automation pour Propulse Lab
+// Quiz Programme 5D - Atelier Marketing & Administration
 const quizData = [
     {
-        question: "Quand on veut optimiser une plateforme subscription avec l'IA, par quoi faut-il commencer ?",
+        question: "Pour accompagner des participant-e-s en insertion dans un atelier marketing/admin, par quoi commencer ?",
         answers: [
-            { text: "Par choisir l'outil le plus \"à la mode\" (ChatGPT, Make, etc.)", correct: false },
-            { text: "Par mapper le subscription lifecycle et identifier les points de friction (churn, onboarding, renouvellement)", correct: true },
-            { text: "Par automatiser tous les emails en même temps", correct: false }
+            { text: "Par leur donner tous les cours théoriques d'un coup", correct: false },
+            { text: "Par comprendre leur niveau, leurs objectifs et adapter une approche formative personnalisée", correct: true },
+            { text: "Par les mettre directement en production sans formation", correct: false }
         ],
-        feedback: "Exactement. L'outil vient après. Ce qui compte d'abord, c'est de comprendre le parcours client et les KPI (MRR, Churn, LTV) pour créer un système performant."
+        feedback: "Exactement. L'accompagnement socioprofessionnel efficace commence par comprendre chaque profil pour adapter la formation et le coaching au poste de travail."
     },
     {
-        question: "À quoi devrait servir l'IA en priorité dans une plateforme Ops-as-a-Service comme Propulse Lab ?",
+        question: "Comment la data & automation peuvent-elles améliorer l'accompagnement des participant-e-s en insertion ?",
         answers: [
-            { text: "À remplacer complètement l'équipe ops", correct: false },
-            { text: "À automatiser les process répétitifs, libérer du temps pour scale et améliorer les KPI subscription", correct: true },
-            { text: "À gérer les clients sans aucune supervision", correct: false }
+            { text: "En remplaçant l'accompagnement humain", correct: false },
+            { text: "En suivant leur progression, détectant les difficultés précocement et libérant du temps pour le coaching individuel", correct: true },
+            { text: "En automatisant tous les échanges avec eux", correct: false }
         ],
-        feedback: "Une IA bien utilisée libère du temps opérationnel pour se concentrer sur la croissance et l'hypercroissance des clients."
+        feedback: "Les outils digitaux permettent de mieux suivre chaque parcours et libèrent du temps pour l'accompagnement humain, essentiel à l'insertion."
     },
     {
-        question: "Pour une plateforme subscription visant 10M€ en 3 ans, quel KPI IA peut-on suivre en priorité ?",
+        question: "Pour organiser un atelier de production marketing/admin avec des personnes en insertion, quelle approche privilégier ?",
         answers: [
-            { text: "Le nombre d'automatisations créées dans Make", correct: false },
-            { text: "Le temps gagné, même si MRR et Churn ne s'améliorent pas", correct: false },
-            { text: "L'impact sur MRR, Churn rate, LTV et CAC : les vrais indicateurs de croissance subscription", correct: true }
+            { text: "Process standardisés rigides sans adaptation", correct: false },
+            { text: "Aucune structure, juste de l'improvisation", correct: false },
+            { text: "Workflows clairs avec formation intégrée progressive et coaching sur le terrain", correct: true }
         ],
-        feedback: "Le succès se mesure sur les KPI subscription : MRR, Churn, LTV, CAC. L'automatisation est un moyen, pas une fin."
+        feedback: "La réussite passe par des process structurés mais adaptables, permettant l'apprentissage par la pratique avec un accompagnement formateur continu."
     },
     {
-        question: "Comment l'IA peut-elle concrètement aider Propulse Lab à propulser ses clients vers l'hypercroissance ?",
+        question: "Comment mesurer la qualité des prestations fournies par l'atelier marketing/admin ?",
         answers: [
-            { text: "En gérant automatiquement les clients sans validation", correct: false },
-            { text: "En analysant les données subscription, prédisant le churn et optimisant les workflows de rétention", correct: true },
-            { text: "En remplaçant complètement le business development", correct: false }
+            { text: "Uniquement par la quantité produite", correct: false },
+            { text: "Via des KPIs mixtes : qualité livrables, progression participants, satisfaction clients internes, taux d'insertion", correct: true },
+            { text: "Pas besoin de mesurer, c'est un atelier social", correct: false }
         ],
-        feedback: "L'IA excelle dans l'analyse prédictive du churn, l'optimisation du lifecycle et l'identification des leviers de croissance — mais la stratégie reste humaine."
+        feedback: "La qualité se mesure sur plusieurs dimensions : résultats concrets, montée en compétences des participant-e-s ET impact sur leur insertion professionnelle."
     },
     {
-        question: "Quand on conçoit une automatisation ops pour une plateforme subscription, la clé est de…",
+        question: "Dans un atelier 5D, l'automatisation des tâches administratives permet de…",
         answers: [
-            { text: "Créer un système scalable, documenté, et facile à maintenir pour croissance rapide", correct: true },
-            { text: "Chercher la solution la plus complexe possible", correct: false },
-            { text: "Automatiser tout, même les process à faible valeur ajoutée", correct: false }
+            { text: "Concentrer les participant-e-s sur des tâches à valeur ajoutée et leur montée en compétences", correct: true },
+            { text: "Réduire les opportunités d'apprentissage pratique", correct: false },
+            { text: "Complexifier inutilement les process", correct: false }
         ],
-        feedback: "Un bon système ops est scalable, maintenable et orienté impact business. C'est ce qui permet d'atteindre 10M€ en 3 ans."
+        feedback: "Automatiser les tâches répétitives libère du temps pour former aux compétences stratégiques (marketing digital, data, communication) qui favorisent l'employabilité."
     }
 ];
 
@@ -409,16 +409,16 @@ const showResults = () => {
     
     // Personalized message based on score
     if (score <= 2) {
-        resultsTitle.textContent = "L'IA pour subscription, ça s'apprend.";
-        resultsMessage.textContent = "Mon rôle : structurer des automatisations ops mesurables sur vos KPI subscription (MRR, Churn, LTV).";
+        resultsTitle.textContent = "L'accompagnement à l'insertion, ça se structure.";
+        resultsMessage.textContent = "Mon rôle : optimiser l'organisation de l'atelier, automatiser l'admin et mesurer la progression pour libérer du temps pour le coaching individuel.";
         resultsIcon.textContent = '🤔';
     } else if (score <= 4) {
-        resultsTitle.textContent = "Bons réflexes ops. On peut scale plus vite.";
-        resultsMessage.textContent = "Avec plus de structure (process, data, KPI), l'automatisation devient un vrai levier d'hypercroissance.";
+        resultsTitle.textContent = "Bons réflexes insertion. On peut aller plus loin.";
+        resultsMessage.textContent = "Avec plus de structure (dashboards suivi, process clairs, formation digitale enrichie), l'atelier 5D devient un vrai tremplin vers l'emploi.";
         resultsIcon.textContent = '💪';
     } else {
-        resultsTitle.textContent = "Même vision : Ops, Data, Scale.";
-        resultsMessage.textContent = "C'est ce que je veux mettre au service de Propulse Lab et de vos clients vers 10M€.";
+        resultsTitle.textContent = "Même vision : Accompagnement, Formation, Insertion.";
+        resultsMessage.textContent = "C'est ce que je veux mettre au service du Programme 5D et de ses participant-e-s en réinsertion.";
         resultsIcon.textContent = '🎯';
     }
     
